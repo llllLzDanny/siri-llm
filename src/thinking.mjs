@@ -117,6 +117,10 @@ export function extractModelThinking(item) {
 			for (const name of ANTHROPIC_EFFORTS) if (effort[name]?.supported === true) levels.push(name);
 		}
 		if (levels.length > 0) return { levels };
+		if (Array.isArray(cap.reasoning?.effort) && cap.reasoning.effort.length > 0) {
+			const rLevels = cap.reasoning.effort.filter(level => typeof level === "string" && level);
+			if (rLevels.length > 0) return { levels: rLevels };
+		}
 		if (thinking?.supported === false && effort?.supported !== true) return { thinking: false };
 	}
 	if (typeof item.thinking === "boolean") return { thinking: item.thinking };

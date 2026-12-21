@@ -23,6 +23,7 @@ export const isChatModel = id => !NOT_CHAT.test(id);
  * @returns {{url:string,headers:Record<string,string>}} 请求
  */
 export function buildModelsRequest(source) {
+	if (source.provider === "opencode-go") return { url: "https://opencode.ai/inference/go/v1/models", headers: requestHeaders(source) };
 	const root = apiRoot(source.baseURL);
 	if (source.format === "gemini") return { url: `${root.replace(/\/openai$/i, "")}/models?pageSize=1000`, headers: requestHeaders(source) };
 	return {
@@ -52,6 +53,7 @@ export function parseModelsWithMeta(status, body, contentType) {
 	const list = Array.isArray(json) ? json : (json?.data ?? json?.models);
 	const seen = new Map();
 	for (const item of Array.isArray(list) ? list : []) {
+		if (item && typeof item === "object" && (item.type === "decision" || item.type === "embedding")) continue;
 		const rawId = typeof item === "string" ? item : (item?.id ?? item?.name);
 		if (typeof rawId !== "string" || !rawId) continue;
 		const id = rawId.replace(/^models\//, "");

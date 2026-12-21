@@ -98,6 +98,17 @@ export const PROVIDERS = {
 		serverTools: model => (/^deepseek-flash$/i.test(model) ? DEEPSEEK_WEB_TOOLS : []),
 		site: "https://chat.deepseek.com",
 	},
+	// OpenCode Go 订阅网关：Chat Completions 端点自动兼容并转换所有文本模型，模型列表在 /inference/go/v1/models
+	"opencode-go": {
+		label: "OpenCode Go",
+		arg: "OpenCodeGo",
+		format: "openai",
+		baseURL: "https://opencode.ai/inference/go/openai/v1",
+		model: "deepseek-v4.1-flash",
+		vision: true,
+		textOnly: /^(?:deepseek-v4-pro|glm-5\.3)$/i,
+		site: "https://opencode.ai/console",
+	},
 	// 地址、格式、模型名都由用户在模块参数里填
 	relay: { label: "中转", arg: "Relay", format: "openai", baseURL: "", model: "", vision: true, site: "", image: { model: "" }, thirdParty: true },
 };
@@ -106,7 +117,7 @@ export const PROVIDERS = {
 export const DEFAULT_PROVIDER = "grok";
 
 /** 常见的别名 */
-const ALIASES = { xai: "grok", anthropic: "claude", gpt: "openai", chatgpt: "openai", google: "gemini", custom: "relay", 中转: "relay" };
+const ALIASES = { xai: "grok", anthropic: "claude", gpt: "openai", chatgpt: "openai", google: "gemini", opencodego: "opencode-go", opencode_go: "opencode-go", "opencode go": "opencode-go", custom: "relay", 中转: "relay" };
 
 /**
  * 把用户填的服务商名字规范成内置名称，或者 custom:<编号>（自定义服务商，在不在由 resolveConfig 再查）。
