@@ -57,7 +57,7 @@ test("opencode-go：对话请求携带 Bearer 与 x-opencode-session，且支持
 	assert.equal(body.stream, false);
 
 	const noSession = buildRequest(cfg, "sys", [{ role: "user", parts: [{ type: "text", text: "你好" }] }]);
-	assert.equal("x-opencode-session" in noSession.headers, false);
+	assert.equal(noSession.headers["x-opencode-session"], "siri-llm-default");
 });
 
 test("opencode-go：模型列表走 /inference/go/v1/models，过滤 decision/embedding 并提取思考档位", () => {
