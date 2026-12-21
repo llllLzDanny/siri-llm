@@ -1,20 +1,20 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;icons/siri-llm.png&quot; width=&quot;180&quot; alt=&quot;Siri 大模型图标&quot;&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="icons/siri-llm.png" width="180" alt="Siri 大模型图标">
+</p>
 
-&lt;h1 align=&quot;center&quot;&gt;Siri 大模型&lt;/h1&gt;
+<h1 align="center">Siri 大模型</h1>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://t.me/SurgeCommunity&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Surge-%E6%94%AF%E6%8C%81-orange?style=flat-square&quot; alt=&quot;Surge&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://t.me/Loon0x00&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Loon-%E6%94%AF%E6%8C%81-blue?style=flat-square&quot; alt=&quot;Loon&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://t.me/egern_app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Egern-%E6%94%AF%E6%8C%81-0d9488?style=flat-square&quot; alt=&quot;Egern&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://t.me/QuanXApp&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Quantumult%20X-%E6%94%AF%E6%8C%81-brightgreen?style=flat-square&quot; alt=&quot;Quantumult X&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://t.me/StashFans&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Stash-%E6%94%AF%E6%8C%81-purple?style=flat-square&quot; alt=&quot;Stash&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://t.me/ShadowrocketApp&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Shadowrocket-%E6%94%AF%E6%8C%81-red?style=flat-square&quot; alt=&quot;Shadowrocket&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/concord-net/FlClash&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/FlClash-%E6%94%AF%E6%8C%81-0ea5e9?style=flat-square&quot; alt=&quot;FlClash&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://t.me/SurgeCommunity"><img src="https://img.shields.io/badge/Surge-%E6%94%AF%E6%8C%81-orange?style=flat-square" alt="Surge"></a>
+  <a href="https://t.me/Loon0x00"><img src="https://img.shields.io/badge/Loon-%E6%94%AF%E6%8C%81-blue?style=flat-square" alt="Loon"></a>
+  <a href="https://t.me/egern_app"><img src="https://img.shields.io/badge/Egern-%E6%94%AF%E6%8C%81-0d9488?style=flat-square" alt="Egern"></a>
+  <a href="https://t.me/QuanXApp"><img src="https://img.shields.io/badge/Quantumult%20X-%E6%94%AF%E6%8C%81-brightgreen?style=flat-square" alt="Quantumult X"></a>
+  <a href="https://t.me/StashFans"><img src="https://img.shields.io/badge/Stash-%E6%94%AF%E6%8C%81-purple?style=flat-square" alt="Stash"></a>
+  <a href="https://t.me/ShadowrocketApp"><img src="https://img.shields.io/badge/Shadowrocket-%E6%94%AF%E6%8C%81-red?style=flat-square" alt="Shadowrocket"></a>
+  <a href="https://github.com/concord-net/FlClash"><img src="https://img.shields.io/badge/FlClash-%E6%94%AF%E6%8C%81-0ea5e9?style=flat-square" alt="FlClash"></a>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;简体中文&lt;/strong&gt; · &lt;a href=&quot;README.en.md&quot;&gt;English&lt;/a&gt;&lt;/p&gt;
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 > 上游项目：[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)（作者：baby）。本分支在此基础上新增 **FlClash 桌面端模块部署支持** 与 **OpenCode Go 内置服务商支持**。
 
@@ -166,10 +166,10 @@ sudo security remove-trusted-cert -d ~/flclash-ca.pem
 - **macOS 上浏览器能打开面板，但 Siri 仍报不可用**：多半是证书仅信任在「登录」钥匙串，按上面 macOS 命令行步骤写入 `/Library/Keychains/System.keychain` 后用 `security dump-trust-settings -d` 复查。
 - **OpenCode Go 请求报错 403 / 区域受限**：检查 OpenCode Console 的 Privacy 区域设置，或更换支持当前区域的 Go 模型。
 
-更多参数、画图、自定义服务商说明见[使用说明](https://www.google.com/search?q=docs%2FUSAGE.md)，自己构建见[开发说明](https://www.google.com/search?q=docs%2FDEVELOPMENT.md)。
+更多参数、画图、自定义服务商说明见[使用说明](docs/USAGE.md)，自己构建见[开发说明](docs/DEVELOPMENT.md)。
 
-> 真机验证过：Surge 和 Loon 的文字回答，视觉智能；续聊和 Gemini 画图的写法由 [@Rabbit-Spec](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FRabbit-Spec) 在 iOS 和 Mac 上测试过；Quantumult X 的远程重写导入由 [@macdaox](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fmacdaox) 在真机上测试过。
-> Shadowrocket 没有官方的模块文档，写法依据官方更新日志和 [@lijedi](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Flijedi) 在真机上跑通的配置；[@find-deer-by-dust](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffind-deer-by-dust) 在 2.2.93、iOS 27.3 上实测，Siri 对话、写作工具、视觉智能、设置页账号名、画图、自定义提示词都被接管，DeepSeek 的余额和联网搜索正常。
+> 真机验证过：Surge 和 Loon 的文字回答，视觉智能；续聊和 Gemini 画图的写法由 [@Rabbit-Spec](https://github.com/Rabbit-Spec) 在 iOS 和 Mac 上测试过；Quantumult X 的远程重写导入由 [@macdaox](https://github.com/macdaox) 在真机上测试过。
+> Shadowrocket 没有官方的模块文档，写法依据官方更新日志和 [@lijedi](https://github.com/lijedi) 在真机上跑通的配置；[@find-deer-by-dust](https://github.com/find-deer-by-dust) 在 2.2.93、iOS 27.3 上实测，Siri 对话、写作工具、视觉智能、设置页账号名、画图、自定义提示词都被接管，DeepSeek 的余额和联网搜索正常。
 > 其余的 Quantumult X 导入之后的运行，以及 Stash 没在真机上用过，依据抓包、官方文档和自动测试编写；设置面板换了新界面，还没有在真机上看过。
 
 ## 免责声明
@@ -179,33 +179,33 @@ sudo security remove-trusted-cert -d ~/flclash-ca.pem
 
 ## License
 
-[MIT license](https://www.google.com/search?q=LICENSE)
+[MIT license](LICENSE)
 
-脚本里打包了 [@nsnanocat/util](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNSNanoCat%2Futil)（Apache-2.0），见 [NOTICE](https://www.google.com/search?q=NOTICE)。
+脚本里打包了 [@nsnanocat/util](https://github.com/NSNanoCat/util)（Apache-2.0），见 [NOTICE](NOTICE)。
 
 ## 致谢
 
 感谢所有贡献者：
 
-&lt;a href=&quot;https://github.com/imbbbbb&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/69034385?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;imbbbbb&quot; title=&quot;imbbbbb&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/githubdulong&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/59136159?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;githubdulong&quot; title=&quot;githubdulong&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/Rabbit-Spec&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/59154499?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;Rabbit-Spec&quot; title=&quot;Rabbit-Spec&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/macdaox&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/51317376?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;macdaox&quot; title=&quot;macdaox&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/leozvc&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/1546505?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;leozvc&quot; title=&quot;leozvc&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/lijedi&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/28985632?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;lijedi&quot; title=&quot;lijedi&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/shine1973&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/93022214?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;shine1973&quot; title=&quot;shine1973&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/flipped0119&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/46236786?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;flipped0119&quot; title=&quot;flipped0119&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/BlankShuvi&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/117816152?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;BlankShuvi&quot; title=&quot;BlankShuvi&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/yilee&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/1199388?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;yilee&quot; title=&quot;yilee&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/find-deer-by-dust&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/87820959?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;find-deer-by-dust&quot; title=&quot;find-deer-by-dust&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/TFOjojo&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/279183633?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;TFOjojo&quot; title=&quot;TFOjojo&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/NSRingo&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/182791244?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;NSRingo&quot; title=&quot;NSRingo&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/52Lxcloud&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/48159191?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;52Lxcloud&quot; title=&quot;52Lxcloud&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/xuhl945&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/144526205?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;xuhl945&quot; title=&quot;xuhl945&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/HankGrimm&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/87528983?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;HankGrimm&quot; title=&quot;HankGrimm&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/XueCL-lionger&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/74045491?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;XueCL-lionger&quot; title=&quot;XueCL-lionger&quot;&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/Gary4j&quot;&gt;&lt;img src=&quot;https://avatars.githubusercontent.com/u/20528134?v=4&amp;s=96&quot; width=&quot;48&quot; height=&quot;48&quot; alt=&quot;Gary4j&quot; title=&quot;Gary4j&quot;&gt;&lt;/a&gt;
+<a href="https://github.com/imbbbbb"><img src="https://avatars.githubusercontent.com/u/69034385?v=4&s=96" width="48" height="48" alt="imbbbbb" title="imbbbbb"></a> <a href="https://github.com/githubdulong"><img src="https://avatars.githubusercontent.com/u/59136159?v=4&s=96" width="48" height="48" alt="githubdulong" title="githubdulong"></a> <a href="https://github.com/Rabbit-Spec"><img src="https://avatars.githubusercontent.com/u/59154499?v=4&s=96" width="48" height="48" alt="Rabbit-Spec" title="Rabbit-Spec"></a> <a href="https://github.com/macdaox"><img src="https://avatars.githubusercontent.com/u/51317376?v=4&s=96" width="48" height="48" alt="macdaox" title="macdaox"></a> <a href="https://github.com/leozvc"><img src="https://avatars.githubusercontent.com/u/1546505?v=4&s=96" width="48" height="48" alt="leozvc" title="leozvc"></a> <a href="https://github.com/lijedi"><img src="https://avatars.githubusercontent.com/u/28985632?v=4&s=96" width="48" height="48" alt="lijedi" title="lijedi"></a> <a href="https://github.com/shine1973"><img src="https://avatars.githubusercontent.com/u/93022214?v=4&s=96" width="48" height="48" alt="shine1973" title="shine1973"></a> <a href="https://github.com/flipped0119"><img src="https://avatars.githubusercontent.com/u/46236786?v=4&s=96" width="48" height="48" alt="flipped0119" title="flipped0119"></a> <a href="https://github.com/BlankShuvi"><img src="https://avatars.githubusercontent.com/u/117816152?v=4&s=96" width="48" height="48" alt="BlankShuvi" title="BlankShuvi"></a> <a href="https://github.com/yilee"><img src="https://avatars.githubusercontent.com/u/1199388?v=4&s=96" width="48" height="48" alt="yilee" title="yilee"></a> <a href="https://github.com/find-deer-by-dust"><img src="https://avatars.githubusercontent.com/u/87820959?v=4&s=96" width="48" height="48" alt="find-deer-by-dust" title="find-deer-by-dust"></a> <a href="https://github.com/TFOjojo"><img src="https://avatars.githubusercontent.com/u/279183633?v=4&s=96" width="48" height="48" alt="TFOjojo" title="TFOjojo"></a> <a href="https://github.com/NSRingo"><img src="https://avatars.githubusercontent.com/u/182791244?v=4&s=96" width="48" height="48" alt="NSRingo" title="NSRingo"></a> <a href="https://github.com/52Lxcloud"><img src="https://avatars.githubusercontent.com/u/48159191?v=4&s=96" width="48" height="48" alt="52Lxcloud" title="52Lxcloud"></a> <a href="https://github.com/xuhl945"><img src="https://avatars.githubusercontent.com/u/144526205?v=4&s=96" width="48" height="48" alt="xuhl945" title="xuhl945"></a> <a href="https://github.com/HankGrimm"><img src="https://avatars.githubusercontent.com/u/87528983?v=4&s=96" width="48" height="48" alt="HankGrimm" title="HankGrimm"></a> <a href="https://github.com/XueCL-lionger"><img src="https://avatars.githubusercontent.com/u/74045491?v=4&s=96" width="48" height="48" alt="XueCL-lionger" title="XueCL-lionger"></a> <a href="https://github.com/Gary4j"><img src="https://avatars.githubusercontent.com/u/20528134?v=4&s=96" width="48" height="48" alt="Gary4j" title="Gary4j"></a>
 
-- [@imbbbbb](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fimbbbbb)：提供了情感支持和精神鼓励。
-- [@githubdulong](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fgithubdulong)（MuTu）：SirilLM 组织的创建者。
-- [@Rabbit-Spec](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FRabbit-Spec)：提交了续聊、Gemini 原生画图和断流重试的修复，重做了设置面板的界面，并在 iOS 和 Mac 上测试。
-- [@macdaox](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fmacdaox)：提交了 Quantumult X 远程重写导入报错的修复（去掉配置文件的段头），并在真机上测试。
-- [@leozvc](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fleozvc)：提交了 Shadowrocket 的支持（专用模块、存储删除和平台识别）。
-- [@lijedi](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Flijedi)：提供了小火箭真机跑通文字问答的配置（WebView 引擎、读请求体），脚本引擎的写法参照了它。
-- [@shine1973](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fshine1973)：提交了 DeepSeek 联网搜索和来源引用卡片的实现。
-- [@flipped0119](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fflipped0119)：提交了中转的 Responses 格式、Responses 与 Claude 格式的联网搜索，以及 gpt-image 画图默认 JPEG，并在自己的中转上测试。
-- [@BlankShuvi](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FBlankShuvi)：提交了基于原图改图（Gemini、ChatGPT、Grok）、连续改图、视觉智能的联网搜索、联网与画图的自动切换和思考强度设置，并在 Gemini 上用真实接口测试。
-- [@yilee](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyilee)：提交了填写完整对话接口地址时绘图路径的修复。
-- [@find-deer-by-dust](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffind-deer-by-dust)：在 Shadowrocket 2.2.93、iOS 27.3 的真机上测试了各项功能，并反馈了账号名刷新和更新模块后失效的问题。
-- [@TFOjojo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FTFOjojo)：用 DeepSeek 的真实接口测出联网搜索和画图同发的限制，并提出了改进建议。
-- [@NSRingo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNSRingo)：让作者充满了动力。
-- [@52Lxcloud](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F52Lxcloud)：他比较帅。
-- [@xuhl945](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fxuhl945)：反馈了 macOS 上证书要信任到系统级的问题。
-- [@HankGrimm](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FHankGrimm)：补全了开发说明的目录。
-- [@XueCL-lionger](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FXueCL-lionger)：报告并修复了切换绘图模型后残留思考强度的问题。
-- [@Gary4j](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGary4j)：提交了中转改图和 Sub2API 异步绘图。
+- [@imbbbbb](https://github.com/imbbbbb)：提供了情感支持和精神鼓励。
+- [@githubdulong](https://github.com/githubdulong)（MuTu）：SirilLM 组织的创建者。
+- [@Rabbit-Spec](https://github.com/Rabbit-Spec)：提交了续聊、Gemini 原生画图和断流重试的修复，重做了设置面板的界面，并在 iOS 和 Mac 上测试。
+- [@macdaox](https://github.com/macdaox)：提交了 Quantumult X 远程重写导入报错的修复（去掉配置文件的段头），并在真机上测试。
+- [@leozvc](https://github.com/leozvc)：提交了 Shadowrocket 的支持（专用模块、存储删除和平台识别）。
+- [@lijedi](https://github.com/lijedi)：提供了小火箭真机跑通文字问答的配置（WebView 引擎、读请求体），脚本引擎的写法参照了它。
+- [@shine1973](https://github.com/shine1973)：提交了 DeepSeek 联网搜索和来源引用卡片的实现。
+- [@flipped0119](https://github.com/flipped0119)：提交了中转的 Responses 格式、Responses 与 Claude 格式的联网搜索，以及 gpt-image 画图默认 JPEG，并在自己的中转上测试。
+- [@BlankShuvi](https://github.com/BlankShuvi)：提交了基于原图改图（Gemini、ChatGPT、Grok）、连续改图、视觉智能的联网搜索、联网与画图的自动切换和思考强度设置，并在 Gemini 上用真实接口测试。
+- [@yilee](https://github.com/yilee)：提交了填写完整对话接口地址时绘图路径的修复。
+- [@find-deer-by-dust](https://github.com/find-deer-by-dust)：在 Shadowrocket 2.2.93、iOS 27.3 的真机上测试了各项功能，并反馈了账号名刷新和更新模块后失效的问题。
+- [@TFOjojo](https://github.com/TFOjojo)：用 DeepSeek 的真实接口测出联网搜索和画图同发的限制，并提出了改进建议。
+- [@NSRingo](https://github.com/NSRingo)：让作者充满了动力。
+- [@52Lxcloud](https://github.com/52Lxcloud)：他比较帅。
+- [@xuhl945](https://github.com/xuhl945)：反馈了 macOS 上证书要信任到系统级的问题。
+- [@HankGrimm](https://github.com/HankGrimm)：补全了开发说明的目录。
+- [@XueCL-lionger](https://github.com/XueCL-lionger)：报告并修复了切换绘图模型后残留思考强度的问题。
+- [@Gary4j](https://github.com/Gary4j)：提交了中转改图和 Sub2API 异步绘图。
 
 由衷感谢点亮 Star 的朋友和所有粉丝，谢谢大家。
